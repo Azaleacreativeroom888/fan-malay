@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catatan Belajar | Komik Azalea</title>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--nila:#14315c;--merah:#a3173c;--emas:#e3b23c;--daun:#1f6f5c;--kain:#fbf6ea;--teks:#23202a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--kain);color:var(--teks);font:16px/1.8 Nunito,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+h1,h2,.logo{font-family:"Yeseva One",serif;font-weight:400}
+.songket{height:28px;background-color:var(--merah);
+ background-image:linear-gradient(45deg,transparent 38%,var(--emas) 38% 50%,transparent 50%),linear-gradient(-45deg,transparent 38%,var(--emas) 38% 50%,transparent 50%);
+ background-size:28px 28px}
+header{background:var(--nila);color:var(--kain)}
+nav{max-width:960px;margin:auto;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.logo{font-size:1.5rem;color:var(--emas);margin-right:auto}
+nav a{text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--emas)}
+.title{max-width:1060px;margin:auto;padding:32px 20px}
+h1{font-size:clamp(2rem,6vw,3rem);color:var(--emas)}
+.layout{max-width:1060px;margin:auto;padding:40px 20px;display:grid;grid-template-columns:minmax(0,3fr) minmax(210px,1fr);gap:32px;align-items:start}
+.note{background:#fff;border:6px double var(--emas);margin-bottom:32px}
+.ja{background:var(--nila);color:var(--kain);padding:16px 20px;font-size:1.1rem}
+.ja small{display:block;color:var(--emas);font-size:.8rem}
+.ms{background:var(--merah);color:#fff;padding:14px 20px;font-size:1.15rem}
+summary{cursor:pointer;padding:12px 20px;font-weight:700;color:var(--daun)}
+dl{padding:0 20px 8px}
+dl div{display:grid;grid-template-columns:170px 1fr;gap:4px 16px;padding:12px 0;border-top:2px dotted var(--emas)}
+dt{font-weight:700;color:var(--merah)}
+aside{position:sticky;top:16px;background:#fff;border-top:8px solid var(--daun);padding:16px}
+aside h3{margin-bottom:8px}
+aside a{display:block;padding:10px 4px;text-decoration:none;font-weight:700;border-bottom:2px dotted var(--emas)}
+aside a:hover{color:var(--merah)}
+@media(max-width:700px){.layout,dl div{grid-template-columns:1fr}aside{position:static}}
+</style>
+<style>
+.blog{max-width:760px;margin:auto;padding:32px 20px 56px}
+.back{display:inline-block;margin-bottom:24px;color:var(--merah);font-weight:700}
+.entry{background:#fff;border:6px double var(--emas);margin-bottom:28px}
+.entry time{display:block;background:var(--nila);color:var(--emas);padding:8px 20px}
+.entry p{padding:16px 20px}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Menu utama">
+    <span class="logo">Komik Azalea</span>
+    <a href="index.html">Utama</a>
+    <a href="translation.html" aria-current="page">Log Terjemahan</a>
+    <a href="blog.html">Blog</a>
+    <a href="gallery.html">Galeri</a>
+    <a href="contact.html">Hubungi</a>
+  </nav>
+  <div class="songket"></div>
+<div class="title"><h1>Catatan Belajar</h1><p>Nota ringkas tentang pembelajaran harian</p></div>
+<div class="songket"></div>
+</header>
+<main class="blog">
+  <a class="back" href="translation.html">← Kembali ke Log Terjemahan</a>
+
+  <article class="entry">
+    <time datetime="2026-09-20">20/09/2026</time>
+    <p lang="ja">ニューエクスプレスは第８課までなんとなく分かるようになったけど、それ以上が難しい。ちょっと長くなると途端に分からなくなる。</p>
+  </article>
+
+  <article class="entry">
+    <time datetime="2026-04-22">22/04/2026</time>
+    <p lang="en">Turns out if you translate a gag with too much energy, it gets rejected. So what's the "safe zone" for comedy? I'm not sure there is one — but I want to slowly get better at landing the joke without losing the punch.</p>
+  </article>
+
+  <article class="entry">
+    <time datetime="2026-04-21">21/04/2026</time>
+    <p lang="en">Personally, I feel like <strong lang="ja">「あんたなんか人間じゃない」</strong> is best captured as <strong>"You are a monster."</strong> — it carries the same emotional weight without being too literal.</p>
+  </article>
+
+  <article class="entry">
+    <time datetime="2026-04-20">20/04/2026</time>
+    <p lang="en">Still wrestling with how to translate <strong>"indeed"</strong> and <strong>"How iconic"</strong> naturally. For now, the plan is to just do a lot of practice translations and focus on speed without dropping quality — improvement comes with reps.</p>
+  </article>
+
+  <!-- Salin blok ini untuk menambah catatan baharu
+  <article class="entry">
+    <time datetime="2026-MM-DD">DD/MM/2026</time>
+    <p>Tulis catatan di sini.</p>
+  </article>
+  -->
+</main>
+<div class="songket"></div>
+<footer>© 2026 Azalea Creative Room</footer>
+</body>
+</html>
