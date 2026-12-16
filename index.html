@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Komik Azalea | Komik dalam Bahasa Melayu</title>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--nila:#14315c;--merah:#a3173c;--emas:#e3b23c;--daun:#1f6f5c;--kain:#fbf6ea;--teks:#23202a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--kain);color:var(--teks);font:16px/1.8 Nunito,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+h1,h2,.logo{font-family:"Yeseva One",serif;font-weight:400}
+.songket{height:28px;background-color:var(--merah);
+ background-image:linear-gradient(45deg,transparent 38%,var(--emas) 38% 50%,transparent 50%),linear-gradient(-45deg,transparent 38%,var(--emas) 38% 50%,transparent 50%);
+ background-size:28px 28px}
+header{background:var(--nila);color:var(--kain)}
+nav{max-width:960px;margin:auto;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.logo{font-size:1.5rem;color:var(--emas);margin-right:auto}
+nav a{text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--emas)}
+.hero{max-width:960px;margin:auto;padding:40px 20px 56px;display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center}
+h1{font-size:clamp(2.4rem,7vw,4.2rem);line-height:1.15;margin-bottom:16px}
+.btn{display:inline-block;margin-top:24px;padding:10px 28px;background:var(--emas);color:var(--nila);font-weight:700;text-decoration:none;border-radius:999px}
+.hero svg{width:100%;max-width:320px;justify-self:center}
+main{max-width:960px;margin:auto;padding:48px 20px}
+h2{color:var(--merah);font-size:1.8rem;margin-bottom:20px}
+.komik{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;margin-bottom:56px}
+.cover{aspect-ratio:3/4;border:6px double var(--emas);border-radius:120px 120px 8px 8px;display:grid;place-items:center;color:var(--kain);background:var(--daun);margin-bottom:10px}
+.komik article:nth-child(2) .cover{background:var(--merah)}
+.komik article:nth-child(3) .cover{background:var(--nila)}
+ul{list-style:none}
+li{padding:12px 0;border-bottom:2px dotted var(--emas)}
+time{display:inline-block;min-width:7.5em;color:var(--daun);font-weight:700}
+footer{background:var(--nila);color:var(--kain);text-align:center;padding:24px}
+@media(max-width:640px){.hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Menu utama">
+    <span class="logo">Komik Azalea</span>
+    <a href="index.html" aria-current="page">Utama</a>
+    <a href="translation.html">Log Terjemahan</a>
+    <a href="blog.html">Blog</a>
+    <a href="gallery.html">Galeri</a>
+    <a href="contact.html">Hubungi</a>
+  </nav>
+  <div class="songket"></div>
+  <div class="hero">
+    <div>
+      <h1>Selamat datang ke dunia komik</h1>
+      <p>Komik asal dari Jepun, kini dalam Bahasa Melayu.</p>
+      <a class="btn" href="#komik">Baca komik</a>
+    </div>
+    <svg viewBox="0 0 200 240" role="img" aria-label="Wau bulan, layang-layang tradisional Melayu">
+      <path d="M100 12C112 55 150 62 192 70C172 112 135 112 108 110L104 140C130 138 150 150 156 172C132 166 116 172 100 192C84 172 68 166 44 172C50 150 70 138 96 140L92 110C65 112 28 112 8 70C50 62 88 55 100 12Z" fill="#a3173c" stroke="#e3b23c" stroke-width="5"/>
+      <path d="M100 18V230" stroke="#e3b23c" stroke-width="3"/>
+      <g fill="#e3b23c"><circle cx="100" cy="80" r="14"/><circle cx="58" cy="85" r="8"/><circle cx="142" cy="85" r="8"/><circle cx="100" cy="160" r="9"/></g>
+      <circle cx="100" cy="80" r="6" fill="#1f6f5c"/>
+    </svg>
+  </div>
+  <div class="songket"></div>
+</header>
+
+<main>
+  <section id="komik">
+    <h2>Komik terbaharu</h2>
+    <div class="komik">
+      <article><div class="cover">Kulit buku</div><h3>Tajuk Komik 1</h3><p>Sinopsis cerita di sini.</p></article>
+      <article><div class="cover">Kulit buku</div><h3>Tajuk Komik 2</h3><p>Sinopsis cerita di sini.</p></article>
+      <article><div class="cover">Kulit buku</div><h3>Tajuk Komik 3</h3><p>Sinopsis cerita di sini.</p></article>
+    </div>
+  </section>
+  <section>
+    <h2>Berita</h2>
+    <ul>
+      <li><time datetime="2026-12-16">16/12/2026</time>Laman web ini telah dibuka!</li>
+    </ul>
+  </section>
+</main>
+
+<div class="songket"></div>
+<footer>© 2026 Azalea Creative Room</footer>
+</body>
+</html>
