@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galeri | Komik Azalea</title>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--nila:#14315c;--merah:#a3173c;--emas:#e3b23c;--daun:#1f6f5c;--kain:#fbf6ea;--teks:#23202a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--kain);color:var(--teks);font:16px/1.8 Nunito,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+h1,h2,.logo{font-family:"Yeseva One",serif;font-weight:400}
+.songket{height:28px;background-color:var(--merah);
+ background-image:linear-gradient(45deg,transparent 38%,var(--emas) 38% 50%,transparent 50%),linear-gradient(-45deg,transparent 38%,var(--emas) 38% 50%,transparent 50%);
+ background-size:28px 28px}
+header{background:var(--nila);color:var(--kain)}
+nav{max-width:960px;margin:auto;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.logo{font-size:1.5rem;color:var(--emas);margin-right:auto}
+nav a{text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--emas)}
+.title{max-width:1060px;margin:auto;padding:32px 20px}
+h1{font-size:clamp(2rem,6vw,3rem);color:var(--emas)}
+.layout{max-width:1060px;margin:auto;padding:40px 20px;display:grid;grid-template-columns:minmax(0,3fr) minmax(210px,1fr);gap:32px;align-items:start}
+.note{background:#fff;border:6px double var(--emas);margin-bottom:32px}
+.ja{background:var(--nila);color:var(--kain);padding:16px 20px;font-size:1.1rem}
+.ja small{display:block;color:var(--emas);font-size:.8rem}
+.ms{background:var(--merah);color:#fff;padding:14px 20px;font-size:1.15rem}
+summary{cursor:pointer;padding:12px 20px;font-weight:700;color:var(--daun)}
+dl{padding:0 20px 8px}
+dl div{display:grid;grid-template-columns:170px 1fr;gap:4px 16px;padding:12px 0;border-top:2px dotted var(--emas)}
+dt{font-weight:700;color:var(--merah)}
+aside{position:sticky;top:16px;background:#fff;border-top:8px solid var(--daun);padding:16px}
+aside h3{margin-bottom:8px}
+aside a{display:block;padding:10px 4px;text-decoration:none;font-weight:700;border-bottom:2px dotted var(--emas)}
+aside a:hover{color:var(--merah)}
+@media(max-width:700px){.layout,dl div{grid-template-columns:1fr}aside{position:static}}
+</style>
+<style>
+.gal{max-width:960px;margin:auto;padding:32px 20px 56px}
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.filter button{font:inherit;font-weight:700;padding:8px 22px;border:3px solid var(--nila);background:#fff;color:var(--nila);border-radius:999px;cursor:pointer}
+.filter button[aria-pressed=true]{background:var(--nila);color:var(--emas)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+.item{background:#fff;border:6px double var(--emas);padding:10px}
+.item[hidden]{display:none}
+.item img,.ph{display:block;width:100%;aspect-ratio:1;object-fit:cover;cursor:zoom-in}
+.item[data-type=komik] img,.item[data-type=komik] .ph{aspect-ratio:3/4;object-fit:contain;background:var(--kain)}
+.ph{display:grid;place-items:center;background:var(--daun);color:var(--kain);cursor:default}
+.item[data-type=komik] .ph{background:var(--merah)}
+.item figcaption{padding-top:8px;font-weight:700}
+.item small{display:block;color:var(--daun);font-weight:400}
+dialog{border:6px double var(--emas);padding:10px;background:#fff;max-width:92vw}
+dialog::backdrop{background:rgba(20,49,92,.8)}
+dialog img{display:block;max-width:100%;max-height:82vh;margin:auto}
+dialog button{display:block;margin:10px auto 0;font:inherit;font-weight:700;padding:6px 24px;border:0;background:var(--nila);color:var(--emas);border-radius:999px;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Menu utama">
+    <span class="logo">Komik Azalea</span>
+    <a href="index.html">Utama</a>
+    <a href="translation.html">Log Terjemahan</a>
+    <a href="blog.html">Blog</a>
+    <a href="gallery.html" aria-current="page">Galeri</a>
+    <a href="contact.html">Hubungi</a>
+  </nav>
+  <div class="songket"></div>
+<div class="title"><h1>Galeri</h1><p>Ilustrasi dan komik</p></div>
+<div class="songket"></div>
+</header>
+<main class="gal">
+  <div class="filter" role="group" aria-label="Tapis">
+    <button type="button" data-f="semua" aria-pressed="true">Semua</button>
+    <button type="button" data-f="ilustrasi" aria-pressed="false">Ilustrasi</button>
+    <button type="button" data-f="komik" aria-pressed="false">Komik</button>
+  </div>
+  <div class="grid" id="grid">
+    <figure class="item" data-type="ilustrasi">
+      <div class="ph" role="img" aria-label="Gambar sementara">Gambar</div>
+      <figcaption>Tajuk 1<small>Ilustrasi</small></figcaption>
+    </figure>
+    <figure class="item" data-type="ilustrasi">
+      <div class="ph" role="img" aria-label="Gambar sementara">Gambar</div>
+      <figcaption>Tajuk 2<small>Ilustrasi</small></figcaption>
+    </figure>
+    <figure class="item" data-type="ilustrasi">
+      <div class="ph" role="img" aria-label="Gambar sementara">Gambar</div>
+      <figcaption>Tajuk 3<small>Ilustrasi</small></figcaption>
+    </figure>
+    <figure class="item" data-type="komik">
+      <div class="ph" role="img" aria-label="Gambar sementara">Gambar</div>
+      <figcaption>Tajuk 1<small>Komik</small></figcaption>
+    </figure>
+    <figure class="item" data-type="komik">
+      <div class="ph" role="img" aria-label="Gambar sementara">Gambar</div>
+      <figcaption>Tajuk 2<small>Komik</small></figcaption>
+    </figure>
+    <figure class="item" data-type="komik">
+      <div class="ph" role="img" aria-label="Gambar sementara">Gambar</div>
+      <figcaption>Tajuk 3<small>Komik</small></figcaption>
+    </figure>
+  </div>
+
+  <!-- Untuk menambah karya: gantikan <div class="ph">…</div> dengan gambar, contohnya
+  <figure class="item" data-type="ilustrasi">   (atau data-type="komik")
+    <img src="nama-gambar.jpg" alt="Penerangan gambar" loading="lazy">
+    <figcaption>Tajuk<small>Ilustrasi</small></figcaption>
+  </figure>
+  -->
+</main>
+<dialog id="dlg"><img alt=""><button type="button">Tutup</button></dialog>
+<div class="songket"></div>
+<footer>© 2026 Azalea Creative Room</footer>
+<script>
+const btns=document.querySelectorAll('.filter button'),items=document.querySelectorAll('.item');
+btns.forEach(b=>b.addEventListener('click',()=>{
+  btns.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  items.forEach(i=>i.hidden=b.dataset.f!=='semua'&&i.dataset.type!==b.dataset.f);
+}));
+const dlg=document.getElementById('dlg'),big=dlg.querySelector('img');
+document.getElementById('grid').addEventListener('click',e=>{
+  const im=e.target.closest('.item img');if(!im)return;
+  big.src=im.src;big.alt=im.alt;dlg.showModal();
+});
+dlg.addEventListener('click',e=>{if(e.target!==big)dlg.close()});
+</script>
+</body>
+</html>
