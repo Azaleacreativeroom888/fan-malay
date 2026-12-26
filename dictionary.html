@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamus | Komik Azalea</title>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--nila:#14315c;--merah:#a3173c;--emas:#e3b23c;--daun:#1f6f5c;--kain:#fbf6ea;--teks:#23202a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--kain);color:var(--teks);font:16px/1.8 Nunito,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+h1,h2,.logo{font-family:"Yeseva One",serif;font-weight:400}
+.songket{height:28px;background-color:var(--merah);
+ background-image:linear-gradient(45deg,transparent 38%,var(--emas) 38% 50%,transparent 50%),linear-gradient(-45deg,transparent 38%,var(--emas) 38% 50%,transparent 50%);
+ background-size:28px 28px}
+header{background:var(--nila);color:var(--kain)}
+nav{max-width:960px;margin:auto;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.logo{font-size:1.5rem;color:var(--emas);margin-right:auto}
+nav a{text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--emas)}
+.title{max-width:1060px;margin:auto;padding:32px 20px}
+h1{font-size:clamp(2rem,6vw,3rem);color:var(--emas)}
+.layout{max-width:1060px;margin:auto;padding:40px 20px;display:grid;grid-template-columns:minmax(0,3fr) minmax(210px,1fr);gap:32px;align-items:start}
+.note{background:#fff;border:6px double var(--emas);margin-bottom:32px}
+.ja{background:var(--nila);color:var(--kain);padding:16px 20px;font-size:1.1rem}
+.ja small{display:block;color:var(--emas);font-size:.8rem}
+.ms{background:var(--merah);color:#fff;padding:14px 20px;font-size:1.15rem}
+summary{cursor:pointer;padding:12px 20px;font-weight:700;color:var(--daun)}
+dl{padding:0 20px 8px}
+dl div{display:grid;grid-template-columns:170px 1fr;gap:4px 16px;padding:12px 0;border-top:2px dotted var(--emas)}
+dt{font-weight:700;color:var(--merah)}
+aside{position:sticky;top:16px;background:#fff;border-top:8px solid var(--daun);padding:16px}
+aside h3{margin-bottom:8px}
+aside a{display:block;padding:10px 4px;text-decoration:none;font-weight:700;border-bottom:2px dotted var(--emas)}
+aside a:hover{color:var(--merah)}
+@media(max-width:700px){.layout,dl div{grid-template-columns:1fr}aside{position:static}}
+</style>
+<style>
+.back{display:inline-block;margin-bottom:20px;color:var(--merah);font-weight:700}
+.search{width:100%;padding:12px 16px;font:inherit;border:3px solid var(--nila);background:#fff;border-radius:4px}
+.count{margin:10px 0 16px;color:var(--daun);font-weight:700;min-height:1.6em}
+.word{background:#fff;border:3px solid var(--emas);border-left:10px solid var(--merah);margin-bottom:12px}
+.word summary{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;padding:12px 16px;cursor:pointer;color:var(--teks)}
+.hw{font-family:"Yeseva One",serif;font-size:1.15rem;color:var(--nila)}
+.pos{background:var(--nila);color:var(--kain);font-size:.75rem;padding:1px 8px;border-radius:2px}
+.detail{padding:4px 16px 16px;border-top:2px dotted var(--emas)}
+.ex{margin-top:10px;font-weight:700;color:var(--merah)}
+.empty{padding:32px 0;text-align:center;color:var(--merah)}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Menu utama">
+    <span class="logo">Komik Azalea</span>
+    <a href="index.html">Utama</a>
+    <a href="translation.html" aria-current="page">Log Terjemahan</a>
+    <a href="blog.html">Blog</a>
+    <a href="gallery.html">Galeri</a>
+    <a href="contact.html">Hubungi</a>
+  </nav>
+  <div class="songket"></div>
+<div class="title"><h1>Kamus</h1><p>Klik pada perkataan untuk melihat penjelasan dan contoh ayat</p></div>
+<div class="songket"></div>
+</header>
+<div class="layout">
+<main style="padding:0;margin:0">
+<a class="back" href="translation.html">← Kembali ke Log Terjemahan</a>
+<input class="search" type="search" id="q" placeholder="Cari perkataan…" autocomplete="off" aria-label="Cari perkataan">
+<p class="count" id="count" aria-live="polite"></p>
+<div id="list"></div>
+</main>
+<aside lang="ja">
+      <h3>📂 メニュー</h3>
+      <a class="sidebar-link" href="grammar.html">文法ノート</a>
+      <a class="sidebar-link" href="novel.html">小説翻訳</a>
+      <a class="sidebar-link" href="studyblog.html">勉強のひとことブログ</a>
+      <a class="sidebar-link" href="dictionary.html">辞書</a>
+</aside>
+</div>
+<div class="songket"></div>
+<footer>© 2026 Azalea Creative Room</footer>
+<script>
+const words = [
+ {
+  "w": "aku",
+  "p": "代名詞",
+  "j": "私（くだけた言い方）",
+  "m": "親しい人との会話や、漫画の台詞で使うくだけた「私」。丁寧な場面では <em>saya</em> を使う。",
+  "e": "Aku lapar.",
+  "t": "おなかすいた。"
+ },
+ {
+  "w": "bukan",
+  "p": "副詞",
+  "j": "〜ではない（名詞の否定）",
+  "m": "名詞を否定するときに使う。動詞や形容詞を否定するときは <em>tidak</em>。",
+  "e": "Ini bukan buku saya.",
+  "t": "これは私の本ではない。"
+ },
+ {
+  "w": "buat",
+  "p": "動詞",
+  "j": "する・作る",
+  "m": "とても守備範囲の広い動詞。くだけた会話では <em>Kau buat apa?</em>（何してるの？）のように使う。",
+  "e": "Kau buat apa?",
+  "t": "何してるの？"
+ },
+ {
+  "w": "ekor",
+  "p": "名詞",
+  "j": "尾・（動物を数える類別詞）",
+  "m": "もとは「尾」。動物を数えるときは数詞のあとに置く（<em>seekor</em> ＝1匹、<em>dua ekor</em> ＝2匹）。",
+  "e": "Saya ada dua ekor kucing.",
+  "t": "猫を2匹飼っている。"
+ },
+ {
+  "w": "hidup",
+  "p": "動詞・名詞",
+  "j": "生きる・人生・生活",
+  "m": "「生きる」という動詞にも、「人生・生活」という名詞にもなる。<em>hidup saya</em> で「私の人生」。",
+  "e": "Hidup ini indah.",
+  "t": "この人生は美しい。"
+ },
+ {
+  "w": "hutang",
+  "p": "名詞",
+  "j": "借金",
+  "m": "<em>berhutang</em> で「借金する」。<em>utang</em> とも書く。",
+  "e": "Dia ada banyak hutang.",
+  "t": "彼は借金がたくさんある。"
+ },
+ {
+  "w": "kau",
+  "p": "代名詞",
+  "j": "あなた（くだけた言い方）",
+  "m": "親しい相手、または乱暴・きつい言い方で使う「あんた」。目上や初対面には使わない。",
+  "e": "Kau dari mana?",
+  "t": "どこから来たの？"
+ },
+ {
+  "w": "kaya",
+  "p": "形容詞",
+  "j": "金持ちの・豊かな",
+  "m": "お金持ちの意味のほか、「資源が豊か」のように「豊富な」の意味でも使う。<em>jadi kaya</em> で「金持ちになる」。",
+  "e": "Dia jadi kaya selepas menang loteri.",
+  "t": "宝くじに当たって金持ちになった。"
+ },
+ {
+  "w": "manusia",
+  "p": "名詞",
+  "j": "人間",
+  "m": "<em>bukan manusia</em> で「人間ではない」。",
+  "e": "Manusia perlu air untuk hidup.",
+  "t": "人間は生きるために水が必要だ。"
+ },
+ {
+  "w": "mula",
+  "p": "名詞・動詞",
+  "j": "始まり・始まる",
+  "m": "<em>ber-</em> を付けた <em>bermula</em> が「始まる」、<em>memulakan</em> が「始める」。",
+  "e": "Filem itu bermula pada pukul lapan.",
+  "t": "その映画は8時に始まる。"
+ },
+ {
+  "w": "nak",
+  "p": "助動詞",
+  "j": "〜したい・〜するつもり",
+  "m": "<em>hendak</em> の口語形。話し言葉や台詞でよく使う。",
+  "e": "Aku nak makan.",
+  "t": "食べたい。"
+ },
+ {
+  "w": "rasa",
+  "p": "動詞・名詞",
+  "j": "感じる・味",
+  "m": "「感じる」と「味」の両方の意味がある。<em>rasanya</em> で「〜な気がする」。",
+  "e": "Rasanya hari ini akan hujan.",
+  "t": "今日は雨が降りそうな気がする。"
+ },
+ {
+  "w": "saat",
+  "p": "名詞",
+  "j": "瞬間・秒",
+  "m": "<em>pada saat itu</em> で「その瞬間に」。時間の単位の「秒」にもなる。",
+  "e": "Pada saat itu, dia tersenyum.",
+  "t": "その瞬間、あの人は笑った。"
+ },
+ {
+  "w": "saya",
+  "p": "代名詞",
+  "j": "私（丁寧な言い方）",
+  "m": "男女どちらでも、初対面や目上の人にも使える「私」。",
+  "e": "Saya pelajar.",
+  "t": "私は学生です。"
+ },
+ {
+  "w": "sekelip mata",
+  "p": "熟語",
+  "j": "あっという間に",
+  "m": "直訳は「まばたき一回」。<em>dalam sekelip mata</em> で「一瞬のうちに」。",
+  "e": "Masa berlalu dalam sekelip mata.",
+  "t": "時間があっという間に過ぎた。"
+ },
+ {
+  "w": "tangkap",
+  "p": "動詞",
+  "j": "捕まえる",
+  "m": "基本形は <em>tangkap</em>。文では <em>menangkap</em> の形になることが多い。",
+  "e": "Polis menangkap pencuri itu.",
+  "t": "警察はその泥棒を捕まえた。"
+ },
+ {
+  "w": "tengah",
+  "p": "副詞",
+  "j": "〜している最中",
+  "m": "もとは「真ん中」。口語では <em>sedang</em> の代わりに使い、<em>tengah makan</em> で「食べている最中」。",
+  "e": "Aku tengah makan.",
+  "t": "今、食べているところ。"
+ },
+ {
+  "w": "tidak",
+  "p": "副詞",
+  "j": "〜ない（動詞・形容詞の否定）",
+  "m": "動詞と形容詞を否定する。名詞の否定は <em>bukan</em>。",
+  "e": "Saya tidak tahu.",
+  "t": "私は知らない。"
+ }
+];
+/* Untuk menambah perkataan, salin satu blok {w,p,j,m,e,t} di atas */
+const q=document.getElementById('q'),list=document.getElementById('list'),count=document.getElementById('count');
+function render(){
+  const s=q.value.trim().toLowerCase();
+  const r=words.filter(x=>!s||x.w.toLowerCase().includes(s)||x.j.includes(s)||x.m.includes(s));
+  count.textContent=r.length?r.length+' perkataan':'';
+  list.innerHTML=r.length?r.map(x=>`<details class="word"><summary><span class="hw">${x.w}</span><span class="pos" lang="ja">${x.p}</span><span lang="ja">${x.j}</span></summary><div class="detail"><p lang="ja">${x.m}</p><p class="ex">${x.e}</p><p lang="ja">${x.t}</p></div></details>`).join(''):'<p class="empty">Tiada hasil untuk “'+s.replace(/</g,'&lt;')+'”.</p>';
+}
+q.addEventListener('input',render);render();
+</script>
+</body>
+</html>
