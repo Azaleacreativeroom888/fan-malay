@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nota Tatabahasa | Komik Azalea</title>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--nila:#14315c;--merah:#a3173c;--emas:#e3b23c;--daun:#1f6f5c;--kain:#fbf6ea;--teks:#23202a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--kain);color:var(--teks);font:16px/1.8 Nunito,sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--emas);outline-offset:3px}
+h1,h2,.logo{font-family:"Yeseva One",serif;font-weight:400}
+.songket{height:28px;background-color:var(--merah);
+ background-image:linear-gradient(45deg,transparent 38%,var(--emas) 38% 50%,transparent 50%),linear-gradient(-45deg,transparent 38%,var(--emas) 38% 50%,transparent 50%);
+ background-size:28px 28px}
+header{background:var(--nila);color:var(--kain)}
+nav{max-width:960px;margin:auto;padding:16px 20px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center}
+.logo{font-size:1.5rem;color:var(--emas);margin-right:auto}
+nav a{text-decoration:none;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--emas)}
+.title{max-width:1060px;margin:auto;padding:32px 20px}
+h1{font-size:clamp(2rem,6vw,3rem);color:var(--emas)}
+.layout{max-width:1060px;margin:auto;padding:40px 20px;display:grid;grid-template-columns:minmax(0,3fr) minmax(210px,1fr);gap:32px;align-items:start}
+.note{background:#fff;border:6px double var(--emas);margin-bottom:32px}
+.ja{background:var(--nila);color:var(--kain);padding:16px 20px;font-size:1.1rem}
+.ja small{display:block;color:var(--emas);font-size:.8rem}
+.ms{background:var(--merah);color:#fff;padding:14px 20px;font-size:1.15rem}
+summary{cursor:pointer;padding:12px 20px;font-weight:700;color:var(--daun)}
+dl{padding:0 20px 8px}
+dl div{display:grid;grid-template-columns:170px 1fr;gap:4px 16px;padding:12px 0;border-top:2px dotted var(--emas)}
+dt{font-weight:700;color:var(--merah)}
+aside{position:sticky;top:16px;background:#fff;border-top:8px solid var(--daun);padding:16px}
+aside h3{margin-bottom:8px}
+aside a{display:block;padding:10px 4px;text-decoration:none;font-weight:700;border-bottom:2px dotted var(--emas)}
+aside a:hover{color:var(--merah)}
+@media(max-width:700px){.layout,dl div{grid-template-columns:1fr}aside{position:static}}
+</style>
+<style>
+html{scroll-behavior:smooth}
+.back{display:inline-block;margin-bottom:20px;color:var(--merah);font-weight:700}
+section{margin-bottom:48px;scroll-margin-top:16px}
+.sh{display:flex;gap:14px;align-items:center;border-bottom:4px solid var(--emas);padding-bottom:10px;margin-bottom:20px}
+.num{flex:none;width:38px;height:38px;border-radius:50%;background:var(--merah);color:#fff;display:grid;place-items:center;font-weight:700}
+.sh h2{font-size:1.4rem;line-height:1.2;margin:0;color:var(--nila)}
+.sh em{display:block;font-size:.85rem;color:var(--daun);font-family:Nunito,sans-serif;font-style:italic}
+.rule{background:#fff;border:3px solid var(--emas);margin-bottom:18px}
+.rt{background:var(--nila);color:var(--kain);padding:10px 16px;font-weight:700;display:flex;gap:10px;align-items:center}
+.tag{margin-left:auto;background:var(--emas);color:var(--nila);font-size:.7rem;padding:1px 8px;border-radius:2px}
+.rb{padding:14px 16px}
+.rb p{margin-bottom:8px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:.92rem}
+th{background:var(--nila);color:var(--emas);text-align:left;padding:6px 12px;white-space:nowrap}
+td{padding:6px 12px;border-bottom:1px solid #eadfc4;vertical-align:top}
+tr:nth-child(even) td{background:var(--kain)}
+.m{font-weight:700;color:var(--merah)}
+.ex{background:var(--kain);border-left:5px solid var(--merah);padding:8px 14px;margin:10px 0}
+.ex .m{display:block}
+.pt{background:#fff6d6;border:2px solid var(--emas);padding:8px 14px;margin:10px 0}
+.pt::before{content:"💡 "}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Menu utama">
+    <span class="logo">Komik Azalea</span>
+    <a href="index.html">Utama</a>
+    <a href="translation.html" aria-current="page">Log Terjemahan</a>
+    <a href="blog.html">Blog</a>
+    <a href="gallery.html">Galeri</a>
+    <a href="contact.html">Hubungi</a>
+  </nav>
+  <div class="songket"></div>
+<div class="title"><h1>Nota Tatabahasa</h1><p>Rujukan tatabahasa Bahasa Melayu</p></div>
+<div class="songket"></div>
+</header>
+<div class="layout">
+<main style="padding:0;margin:0" lang="ja">
+<a class="back" href="translation.html">← <span lang="ms">Kembali ke Log Terjemahan</span></a>
+<section id="kalimat">
+<div class="sh"><span class="num">1</span><h2>基本の語順<em lang="ms">Susunan ayat</em></h2></div>
+<div class="rule"><div class="rt">語順は主語・動詞・目的語<span class="tag" lang="ms">SVO</span></div><div class="rb"><p>日本語と違い、英語と同じ「主語 → 動詞 → 目的語」の順。動詞は人称でも時制でも形が変わらない。</p><div class="ex"><span class="m" lang="ms">Aku makan nasi.</span>私はご飯を食べる。</div><div class="pt">動詞が活用しないので、時は <em>semalam</em>（昨夜）、<em>esok</em>（明日）などの語や、後述の助詞で表す。</div></div></div>
+<div class="rule"><div class="rt">「〜は…だ」にbe動詞はいらない<span class="tag" lang="ms">ayat nama · ayat adjektif</span></div><div class="rb"><p>名詞や形容詞をそのまま並べるだけで文になる。</p><div class="ex"><span class="m" lang="ms">Dia pelajar.</span>彼（彼女）は学生だ。</div><div class="ex"><span class="m" lang="ms">Bunga ini cantik.</span>この花は美しい。</div><div class="pt">名詞の文を否定するときは <em>bukan</em> を置く（第3章）。</div></div></div>
+</section>
+<section id="ganti-nama">
+<div class="sh"><span class="num">2</span><h2>人称代名詞<em lang="ms">Kata ganti nama diri</em></h2></div>
+<div class="rule"><div class="rt">主な人称代名詞</div><div class="rb"><div class="tw"><table><tr><th>意味</th><th>形</th><th>使う場面</th></tr><tr><td>私</td><td><span class="m" lang="ms">saya</span></td><td>丁寧。誰に対しても使える</td></tr><tr><td></td><td><span class="m" lang="ms">aku</span></td><td>くだけた「私」。友達や台詞で</td></tr><tr><td>あなた</td><td><span class="m" lang="ms">anda</span></td><td>公の場や広告などの丁寧な「あなた」</td></tr><tr><td></td><td><span class="m" lang="ms">awak</span></td><td>親しい相手に</td></tr><tr><td></td><td><span class="m" lang="ms">kau</span></td><td>くだけた、または乱暴な言い方</td></tr><tr><td>彼・彼女</td><td><span class="m" lang="ms">dia</span></td><td>性別の区別はない</td></tr><tr><td>私たち</td><td><span class="m" lang="ms">kami</span></td><td>聞き手を<strong>含まない</strong></td></tr><tr><td></td><td><span class="m" lang="ms">kita</span></td><td>聞き手を<strong>含む</strong></td></tr><tr><td>彼ら</td><td><span class="m" lang="ms">mereka</span></td><td>人に使う</td></tr></table></div><div class="ex"><span class="m" lang="ms">Kami tinggal di Tokyo.</span>私たち（あなたは含まない）は東京に住んでいる。</div><div class="ex"><span class="m" lang="ms">Kita pergi sekarang.</span>私たち（あなたも一緒に）は今行く。</div><div class="pt">日本語の「私たち」にあたる語が2つある。聞き手が入るかどうかで <em>kami</em> と <em>kita</em> を使い分ける。</div></div></div>
+</section>
+<section id="nafi">
+<div class="sh"><span class="num">3</span><h2>否定<em lang="ms">Penafian</em></h2></div>
+<div class="rule"><div class="rt">4つの否定語<span class="tag" lang="ms">tidak · bukan · jangan · belum</span></div><div class="rb"><div class="tw"><table><tr><th>語</th><th>使い方</th><th>例</th></tr><tr><td><span class="m" lang="ms">tidak</span></td><td>動詞・形容詞の否定</td><td><span class="m" lang="ms">Saya tidak makan daging.</span>（肉を食べない）</td></tr><tr><td><span class="m" lang="ms">bukan</span></td><td>名詞の否定</td><td><span class="m" lang="ms">Ini bukan kucing.</span>（これは猫ではない）</td></tr><tr><td><span class="m" lang="ms">jangan</span></td><td>禁止「〜するな」</td><td><span class="m" lang="ms">Jangan pergi!</span>（行くな！）</td></tr><tr><td><span class="m" lang="ms">belum</span></td><td>「まだ〜ない」</td><td><span class="m" lang="ms">Dia belum makan.</span>（彼はまだ食べていない）</td></tr></table></div><div class="pt">話し言葉では <em>tidak</em> が <em>tak</em> になることが多い。</div></div></div>
+</section>
+<section id="masa">
+<div class="sh"><span class="num">4</span><h2>時を表す語<em lang="ms">Kata penanda masa</em></h2></div>
+<div class="rule"><div class="rt">動詞の前に置く助詞<span class="tag" lang="ms">sudah · sedang · akan</span></div><div class="rb"><div class="tw"><table><tr><th>語</th><th>意味</th><th>例</th></tr><tr><td><span class="m" lang="ms">sudah</span></td><td>完了「もう〜した」</td><td><span class="m" lang="ms">Aku sudah makan.</span>（もう食べた）</td></tr><tr><td><span class="m" lang="ms">sedang / tengah</span></td><td>進行「〜している最中」</td><td><span class="m" lang="ms">Aku tengah makan.</span>（今食べている）</td></tr><tr><td><span class="m" lang="ms">akan</span></td><td>未来「〜するだろう」</td><td><span class="m" lang="ms">Aku akan makan.</span>（食べるつもりだ）</td></tr><tr><td><span class="m" lang="ms">belum</span></td><td>未完了「まだ〜していない」</td><td><span class="m" lang="ms">Aku belum makan.</span>（まだ食べていない）</td></tr></table></div><div class="ex"><span class="m" lang="ms">Semalam saya makan nasi.</span>昨夜、ご飯を食べた。</div><div class="pt"><em>tengah</em> は <em>sedang</em> の口語形。時を表す語（<em>semalam</em> など）があれば、助詞は省略できる。</div></div></div>
+</section>
+<section id="imbuhan">
+<div class="sh"><span class="num">5</span><h2>接頭辞<em lang="ms">Imbuhan</em></h2></div>
+<div class="rule"><div class="rt">ber-：状態・持つ・自動詞<span class="tag" lang="ms">awalan ber-</span></div><div class="rb"><div class="tw"><table><tr><th>語幹</th><th>ber- 付き</th><th>意味</th></tr><tr><td><span class="m" lang="ms">mula</span></td><td><span class="m" lang="ms">bermula</span></td><td>始まる</td></tr><tr><td><span class="m" lang="ms">hutang</span></td><td><span class="m" lang="ms">berhutang</span></td><td>借金する</td></tr><tr><td><span class="m" lang="ms">main</span></td><td><span class="m" lang="ms">bermain</span></td><td>遊ぶ</td></tr></table></div></div></div>
+<div class="rule"><div class="rt">meN-：能動の動詞を作る<span class="tag" lang="ms">awalan meN-</span></div><div class="rb"><p>語幹の最初の音によって形が変わる。</p><div class="tw"><table><tr><th>語頭の音</th><th>形</th><th>例</th></tr><tr><td>l, m, n, r, y, w</td><td><span class="m" lang="ms">me-</span></td><td><span class="m" lang="ms">lihat → melihat</span>（見る）</td></tr><tr><td>b, f, p（pは落ちる）</td><td><span class="m" lang="ms">mem-</span></td><td><span class="m" lang="ms">baca → membaca</span>（読む）、<span class="m" lang="ms">pukul → memukul</span>（殴る）</td></tr><tr><td>d, c, j, t（tは落ちる）</td><td><span class="m" lang="ms">men-</span></td><td><span class="m" lang="ms">dengar → mendengar</span>（聞く）、<span class="m" lang="ms">tulis → menulis</span>（書く）</td></tr><tr><td>g, h, 母音, k（kは落ちる）</td><td><span class="m" lang="ms">meng-</span></td><td><span class="m" lang="ms">gambar → menggambar</span>（描く）、<span class="m" lang="ms">ambil → mengambil</span>（取る）</td></tr><tr><td>s（sは落ちる）</td><td><span class="m" lang="ms">meny-</span></td><td><span class="m" lang="ms">sapu → menyapu</span>（掃く）</td></tr></table></div><div class="ex"><span class="m" lang="ms">Polis menangkap pencuri itu.</span>警察はその泥棒を捕まえた。</div><div class="pt">話し言葉や台詞では meN- を付けない基本形がよく使われる（<em>Aku nak tangkap kappa.</em>）。</div></div></div>
+<div class="rule"><div class="rt">di-：受身<span class="tag" lang="ms">awalan di-</span></div><div class="rb"><p>目的語を主語にして、<em>di-</em> ＋ 語幹で受身になる。</p><div class="ex"><span class="m" lang="ms">Pencuri itu ditangkap polis.</span>その泥棒は警察に捕まえられた。</div><div class="pt">動作をした人を示すときは <em>oleh</em>（〜によって）を使うこともある。</div></div></div>
+</section>
+<section id="penjodoh">
+<div class="sh"><span class="num">6</span><h2>数え方（類別詞）<em lang="ms">Penjodoh bilangan</em></h2></div>
+<div class="rule"><div class="rt">数詞のあとに置く類別詞<span class="tag" lang="ms">seekor · seorang · sebuah</span></div><div class="rb"><div class="tw"><table><tr><th>類別詞</th><th>数えるもの</th><th>例</th></tr><tr><td><span class="m" lang="ms">ekor</span></td><td>動物</td><td><span class="m" lang="ms">dua ekor kucing</span>（猫2匹）</td></tr><tr><td><span class="m" lang="ms">orang</span></td><td>人</td><td><span class="m" lang="ms">seorang pelajar</span>（学生1人）</td></tr><tr><td><span class="m" lang="ms">buah</span></td><td>家・本・車など大きめの物</td><td><span class="m" lang="ms">sebuah rumah</span>（家1軒）、<span class="m" lang="ms">tiga buah buku</span>（本3冊）</td></tr><tr><td><span class="m" lang="ms">biji</span></td><td>卵・果物など小さく丸い物</td><td><span class="m" lang="ms">dua biji telur</span>（卵2個）</td></tr><tr><td><span class="m" lang="ms">helai</span></td><td>紙・服など薄い物</td><td><span class="m" lang="ms">sehelai kertas</span>（紙1枚）</td></tr><tr><td><span class="m" lang="ms">batang</span></td><td>木・ペンなど細長い物</td><td><span class="m" lang="ms">sebatang pen</span>（ペン1本）</td></tr></table></div><div class="pt"><em>se-</em> は「1つの」。<em>seekor</em> ＝ <em>satu ekor</em>。</div></div></div>
+</section>
+<section id="hukum-dm">
+<div class="sh"><span class="num">7</span><h2>修飾の順番<em lang="ms">Hukum D-M</em></h2></div>
+<div class="rule"><div class="rt">修飾する語は後ろに置く<span class="tag" lang="ms">D-M</span></div><div class="rb"><div class="tw"><table><tr><th>日本語</th><th>マレーシア語</th><th>型</th></tr><tr><td>大きな家</td><td><span class="m" lang="ms">rumah besar</span></td><td>名詞 ＋ 形容詞</td></tr><tr><td>私の人生</td><td><span class="m" lang="ms">hidup saya</span></td><td>名詞 ＋ 持ち主</td></tr><tr><td>その猫</td><td><span class="m" lang="ms">kucing itu</span></td><td>名詞 ＋ 指示詞（itu / ini）</td></tr></table></div><p>節で名詞を説明するときは <em>yang</em> でつなぐ。</p><div class="ex"><span class="m" lang="ms">Buku yang saya beli mahal.</span>私が買った本は高い。</div><div class="pt">日本語や英語の形容詞とは語順が逆。後ろから前へ読むと日本語に近くなる。</div></div></div>
+</section>
+<section id="soalan">
+<div class="sh"><span class="num">8</span><h2>疑問文<em lang="ms">Ayat tanya</em></h2></div>
+<div class="rule"><div class="rt">疑問詞<span class="tag" lang="ms">apa · siapa · mana</span></div><div class="rb"><div class="tw"><table><tr><th>語</th><th>意味</th><th>例</th></tr><tr><td><span class="m" lang="ms">apa</span></td><td>何</td><td><span class="m" lang="ms">Kau buat apa?</span>（何してるの？）</td></tr><tr><td><span class="m" lang="ms">siapa</span></td><td>誰</td><td><span class="m" lang="ms">Siapa nama awak?</span>（名前は？）</td></tr><tr><td><span class="m" lang="ms">mana</span></td><td>どこ・どれ</td><td><span class="m" lang="ms">Dia pergi ke mana?</span>（彼はどこへ行くの？）</td></tr><tr><td><span class="m" lang="ms">bila</span></td><td>いつ</td><td><span class="m" lang="ms">Bila awak datang?</span>（いつ来るの？）</td></tr><tr><td><span class="m" lang="ms">kenapa</span></td><td>なぜ</td><td><span class="m" lang="ms">Kenapa kau marah?</span>（なぜ怒っているの？）</td></tr><tr><td><span class="m" lang="ms">berapa</span></td><td>いくつ・いくら</td><td><span class="m" lang="ms">Berapa harganya?</span>（いくらですか？）</td></tr></table></div><div class="pt">疑問詞は日本語と同じく、答えが入る位置にそのまま置く。</div></div></div>
+<div class="rule"><div class="rt">はい・いいえで答える質問<span class="tag" lang="ms">adakah</span></div><div class="rb"><p>文頭に <em>adakah</em> を付けるか、語順はそのまま語尾を上げる。</p><div class="ex"><span class="m" lang="ms">Adakah awak lapar?</span>おなかがすいていますか？</div></div></div>
+</section>
+<section id="ganda">
+<div class="sh"><span class="num">9</span><h2>語の重複<em lang="ms">Kata ganda</em></h2></div>
+<div class="rule"><div class="rt">同じ語を2回繰り返す<span class="tag" lang="ms">reduplikasi</span></div><div class="rb"><div class="tw"><table><tr><th>働き</th><th>例</th></tr><tr><td>複数</td><td><span class="m" lang="ms">buku-buku</span>（本たち）、<span class="m" lang="ms">kawan-kawan</span>（友達たち）</td></tr><tr><td>意味が変わる</td><td><span class="m" lang="ms">kadang-kadang</span>（ときどき）、<span class="m" lang="ms">jalan-jalan</span>（ぶらぶら歩く）</td></tr><tr><td>強める</td><td><span class="m" lang="ms">cepat-cepat</span>（大急ぎで）</td></tr></table></div><div class="pt">数詞があるときは重複しない。<em>tiga buku</em>（本3冊）で、<em>tiga buku-buku</em> とは言わない。</div></div></div>
+</section>
+</main>
+<aside lang="ja">
+<h3>📂 目次</h3>
+<a href="#kalimat">基本の語順</a><a href="#ganti-nama">人称代名詞</a><a href="#nafi">否定</a><a href="#masa">時を表す語</a><a href="#imbuhan">接頭辞</a><a href="#penjodoh">数え方（類別詞）</a><a href="#hukum-dm">修飾の順番</a><a href="#soalan">疑問文</a><a href="#ganda">語の重複</a>
+</aside>
+</div>
+<div class="songket"></div>
+<footer>© 2026 Azalea Creative Room</footer>
+</body>
+</html>
